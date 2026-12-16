@@ -3,14 +3,14 @@
 ; et ne sont pas effacés à la désinstallation.
 
 #define AppName "Orical Photos"
-#define AppVersion "1.0.0"
+#define AppVersion "0.1.0"
 #define AppExe "OricalPhotos.App.exe"
 
 [Setup]
 AppId={{7E4A9C21-5B18-4D6F-A3E2-8C1F0B6D94A7}
 AppName={#AppName}
 AppVersion={#AppVersion}
-AppVerName={#AppName} {#AppVersion}
+AppVerName={#AppName} {#AppVersion} alpha
 AppPublisher=Orical
 DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}

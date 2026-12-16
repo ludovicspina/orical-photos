@@ -16,7 +16,7 @@
     <LangVersion>13.0</LangVersion>
     <DefaultLanguage>fr-FR</DefaultLanguage>
     <NeutralLanguage>fr-FR</NeutralLanguage>
-    <Version>1.0.0</Version>
+    <Version>0.1.0-alpha</Version>
     <Product>Orical Photos</Product>
     <AssemblyTitle>Orical Photos</AssemblyTitle>
     <ApplicationIcon>Assets\OricalPhotos.ico</ApplicationIcon>
