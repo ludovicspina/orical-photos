@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.log
+.idea/
+_build/
+publish/
+installer/stage/
+/OricalPhotos.exe
+/OricalPhotos-Setup.exe

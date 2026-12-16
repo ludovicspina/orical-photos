@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle.Text" xml:space="preserve"><value>Orical Photos</value></data>
+  <data name="NavLibrary.Text" xml:space="preserve"><value>Bibliothèque</value></data>
+  <data name="NavDuplicates.Text" xml:space="preserve"><value>Doublons</value></data>
+  <data name="NavBackup.Text" xml:space="preserve"><value>Sauvegarde</value></data>
+  <data name="NavSettings.Text" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="IndexButton.Text" xml:space="preserve"><value>Indexer</value></data>
+  <data name="CancelButton.Text" xml:space="preserve"><value>Annuler</value></data>
+  <data name="RefreshButton.Text" xml:space="preserve"><value>Actualiser</value></data>
+  <data name="ViewModeButton.Text" xml:space="preserve"><value>Affichage</value></data>
+  <data name="SlideshowButton.Text" xml:space="preserve"><value>Diaporama</value></data>
+  <data name="PrintButton.Text" xml:space="preserve"><value>Imprimer</value></data>
+  <data name="CompareButton.Text" xml:space="preserve"><value>Comparer</value></data>
+  <data name="PhoneButton.Text" xml:space="preserve"><value>Téléphone</value></data>
+  <data name="PrintNone.Text" xml:space="preserve"><value>Sélectionnez une photo à imprimer.</value></data>
+  <data name="MoveButton.Text" xml:space="preserve"><value>Déplacer</value></data>
+  <data name="DeleteButton.Text" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve"><value>Rechercher nom, tag, appareil…</value></data>
+  <data name="EmptyLibrary.Text" xml:space="preserve"><value>Aucune photo. Choisissez un dossier et lancez l'indexation.</value></data>
+  <data name="EmptyIndex.Content" xml:space="preserve"><value>Indexer la bibliothèque</value></data>
+  <data name="SelectPhoto.Text" xml:space="preserve"><value>Sélectionnez une photo</value></data>
+  <data name="GpsFilter.Header" xml:space="preserve"><value>GPS</value></data>
+  <data name="TrashFilter.Header" xml:space="preserve"><value>Corbeille</value></data>
+  <data name="AddTagButton.Content" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="CreateAlbumButton.Content" xml:space="preserve"><value>Créer</value></data>
+  <data name="AddAlbumButton.Content" xml:space="preserve"><value>Ajouter la sélection à l'album</value></data>
+  <data name="RenameButton.Content" xml:space="preserve"><value>Renommer la sélection</value></data>
+  <data name="OpenButton.Content" xml:space="preserve"><value>Ouvrir</value></data>
+  <data name="RevealButton.Content" xml:space="preserve"><value>Explorer</value></data>
+  <data name="RestoreButton.Content" xml:space="preserve"><value>Restaurer</value></data>
+  <data name="AllPhotos" xml:space="preserve"><value>Toute la bibliothèque</value></data>
+  <data name="AllAlbums" xml:space="preserve"><value>Tous les albums</value></data>
+  <data name="StageDiscover" xml:space="preserve"><value>Découverte</value></data>
+  <data name="StageAnalyze" xml:space="preserve"><value>Analyse</value></data>
+  <data name="StageFinalize" xml:space="preserve"><value>Finalisation</value></data>
+  <data name="StageDone" xml:space="preserve"><value>Terminé</value></data>
+  <data name="IndexCancelled" xml:space="preserve"><value>Indexation annulée</value></data>
+  <data name="Ready" xml:space="preserve"><value>Prêt</value></data>
+  <data name="MultipleSelection" xml:space="preserve"><value>éléments sélectionnés</value></data>
+  <data name="SortTakenDesc" xml:space="preserve"><value>Date, plus récentes</value></data>
+  <data name="SortTakenAsc" xml:space="preserve"><value>Date, plus anciennes</value></data>
+  <data name="SortNameAsc" xml:space="preserve"><value>Nom (A-Z)</value></data>
+  <data name="SortNameDesc" xml:space="preserve"><value>Nom (Z-A)</value></data>
+  <data name="SortSizeDesc" xml:space="preserve"><value>Taille, plus grandes</value></data>
+  <data name="SortSizeAsc" xml:space="preserve"><value>Taille, plus petites</value></data>
+  <data name="RestartLanguage" xml:space="preserve"><value>Redémarrez l'application pour appliquer la langue.</value></data>
+  <data name="SettingsSaved" xml:space="preserve"><value>Paramètres enregistrés.</value></data>
+  <data name="NoBackupFolder" xml:space="preserve"><value>Choisissez un dossier de sauvegarde.</value></data>
+  <data name="BackupDone" xml:space="preserve"><value>Sauvegarde terminée.</value></data>
+  <data name="DuplicatesReady" xml:space="preserve"><value>Groupes de doublons à jour.</value></data>
+</root>

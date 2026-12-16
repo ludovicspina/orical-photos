@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="OricalPhotos.App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid x:Name="Root" Background="{StaticResource OricalBackground}" RequestedTheme="Dark">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="36" />
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="TitleBar" Background="{StaticResource OricalBackground}">
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center" Margin="16,0,160,0">
+                <Image Width="18" Height="18" Source="ms-appx:///Assets/Logo.png" />
+                <TextBlock
+                    x:Uid="AppTitle"
+                    Text="Orical Photos"
+                    VerticalAlignment="Center"
+                    Foreground="{StaticResource OricalText}"
+                    FontSize="12"
+                    FontWeight="SemiBold"
+                    CharacterSpacing="40" />
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="1" Background="{StaticResource OricalBackground}" BorderBrush="{StaticResource OricalStroke}" BorderThickness="0,0,0,1">
+            <StackPanel Orientation="Horizontal" Spacing="2" Margin="8,0,0,0">
+                <Button x:Name="NavLibrary" Tag="library" Click="Nav_Click" Style="{StaticResource NavButtonStyle}">
+                    <Grid>
+                        <TextBlock x:Name="NavLibraryText" x:Uid="NavLibrary" Text="Bibliothèque" Margin="16,0" VerticalAlignment="Center" />
+                        <Border x:Name="NavLibraryMark" Height="2" VerticalAlignment="Bottom" Margin="16,0" />
+                    </Grid>
+                </Button>
+                <Button x:Name="NavBackup" Tag="backup" Click="Nav_Click" Style="{StaticResource NavButtonStyle}">
+                    <Grid>
+                        <TextBlock x:Name="NavBackupText" x:Uid="NavBackup" Text="Sauvegarde" Margin="16,0" VerticalAlignment="Center" />
+                        <Border x:Name="NavBackupMark" Height="2" VerticalAlignment="Bottom" Margin="16,0" />
+                    </Grid>
+                </Button>
+                <Button x:Name="NavSettings" Tag="settings" Click="Nav_Click" Style="{StaticResource NavButtonStyle}">
+                    <Grid>
+                        <TextBlock x:Name="NavSettingsText" x:Uid="NavSettings" Text="Paramètres" Margin="16,0" VerticalAlignment="Center" />
+                        <Border x:Name="NavSettingsMark" Height="2" VerticalAlignment="Bottom" Margin="16,0" />
+                    </Grid>
+                </Button>
+            </StackPanel>
+        </Border>
+
+        <Frame x:Name="ContentFrame" Grid.Row="2" Background="{StaticResource OricalBackground}" />
+    </Grid>
+</Window>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle.Text" xml:space="preserve"><value>Orical Photos</value></data>
+  <data name="NavLibrary.Text" xml:space="preserve"><value>Library</value></data>
+  <data name="NavDuplicates.Text" xml:space="preserve"><value>Duplicates</value></data>
+  <data name="NavBackup.Text" xml:space="preserve"><value>Backup</value></data>
+  <data name="NavSettings.Text" xml:space="preserve"><value>Settings</value></data>
+  <data name="IndexButton.Text" xml:space="preserve"><value>Index</value></data>
+  <data name="CancelButton.Text" xml:space="preserve"><value>Cancel</value></data>
+  <data name="RefreshButton.Text" xml:space="preserve"><value>Refresh</value></data>
+  <data name="ViewModeButton.Text" xml:space="preserve"><value>View</value></data>
+  <data name="SlideshowButton.Text" xml:space="preserve"><value>Slideshow</value></data>
+  <data name="PrintButton.Text" xml:space="preserve"><value>Print</value></data>
+  <data name="CompareButton.Text" xml:space="preserve"><value>Compare</value></data>
+  <data name="PhoneButton.Text" xml:space="preserve"><value>Phone</value></data>
+  <data name="PrintNone.Text" xml:space="preserve"><value>Select a photo to print.</value></data>
+  <data name="MoveButton.Text" xml:space="preserve"><value>Move</value></data>
+  <data name="DeleteButton.Text" xml:space="preserve"><value>Delete</value></data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve"><value>Search name, tag, camera…</value></data>
+  <data name="EmptyLibrary.Text" xml:space="preserve"><value>No photos yet. Choose a folder and start indexing.</value></data>
+  <data name="EmptyIndex.Content" xml:space="preserve"><value>Index the library</value></data>
+  <data name="SelectPhoto.Text" xml:space="preserve"><value>Select a photo</value></data>
+  <data name="GpsFilter.Header" xml:space="preserve"><value>GPS</value></data>
+  <data name="TrashFilter.Header" xml:space="preserve"><value>Trash</value></data>
+  <data name="AddTagButton.Content" xml:space="preserve"><value>Add</value></data>
+  <data name="CreateAlbumButton.Content" xml:space="preserve"><value>Create</value></data>
+  <data name="AddAlbumButton.Content" xml:space="preserve"><value>Add selection to album</value></data>
+  <data name="RenameButton.Content" xml:space="preserve"><value>Rename selection</value></data>
+  <data name="OpenButton.Content" xml:space="preserve"><value>Open</value></data>
+  <data name="RevealButton.Content" xml:space="preserve"><value>Show in Explorer</value></data>
+  <data name="RestoreButton.Content" xml:space="preserve"><value>Restore</value></data>
+  <data name="AllPhotos" xml:space="preserve"><value>Entire library</value></data>
+  <data name="AllAlbums" xml:space="preserve"><value>All albums</value></data>
+  <data name="StageDiscover" xml:space="preserve"><value>Discovering</value></data>
+  <data name="StageAnalyze" xml:space="preserve"><value>Analyzing</value></data>
+  <data name="StageFinalize" xml:space="preserve"><value>Finishing</value></data>
+  <data name="StageDone" xml:space="preserve"><value>Done</value></data>
+  <data name="IndexCancelled" xml:space="preserve"><value>Indexing cancelled</value></data>
+  <data name="Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="MultipleSelection" xml:space="preserve"><value>items selected</value></data>
+  <data name="SortTakenDesc" xml:space="preserve"><value>Date, newest</value></data>
+  <data name="SortTakenAsc" xml:space="preserve"><value>Date, oldest</value></data>
+  <data name="SortNameAsc" xml:space="preserve"><value>Name (A-Z)</value></data>
+  <data name="SortNameDesc" xml:space="preserve"><value>Name (Z-A)</value></data>
+  <data name="SortSizeDesc" xml:space="preserve"><value>Size, largest</value></data>
+  <data name="SortSizeAsc" xml:space="preserve"><value>Size, smallest</value></data>
+  <data name="RestartLanguage" xml:space="preserve"><value>Restart the app to apply the language.</value></data>
+  <data name="SettingsSaved" xml:space="preserve"><value>Settings saved.</value></data>
+  <data name="NoBackupFolder" xml:space="preserve"><value>Choose a backup folder.</value></data>
+  <data name="BackupDone" xml:space="preserve"><value>Backup finished.</value></data>
+  <data name="DuplicatesReady" xml:space="preserve"><value>Duplicate groups are up to date.</value></data>
+</root>
